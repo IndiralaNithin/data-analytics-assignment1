@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistics Assignment - Excel File Downloads</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- SheetJS Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Statistics Assignment</h1>
+            <p class="subtitle">Download Excel Files for Data Analysis</p>
+        </header>
+
+        <main>
+            <div class="card-grid">
+                <!-- Q1 - Paired t-test -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Question 1</h2>
+                        <span class="badge">Paired t-test</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="description">Before and After comparison data</p>
+                        <ul class="data-info">
+                            <li>15 paired observations</li>
+                            <li>Columns: Before, After</li>
+                        </ul>
+                    </div>
+                    <button class="download-btn" onclick="downloadQ1()">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Q1 Data
+                    </button>
+                </div>
+
+                <!-- Q2 - Independent t-test -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Question 2</h2>
+                        <span class="badge">Independent t-test</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="description">Old vs New Textbook comparison</p>
+                        <ul class="data-info">
+                            <li>15 observations per group</li>
+                            <li>Columns: Old Textbook, New Textbook</li>
+                        </ul>
+                    </div>
+                    <button class="download-btn" onclick="downloadQ2()">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Q2 Data
+                    </button>
+                </div>
+
+                <!-- Q3 - Summary Statistics -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Question 3</h2>
+                        <span class="badge">Summary Statistics</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="description">Male vs Female group statistics</p>
+                        <ul class="data-info">
+                            <li>2 groups (n=10 each)</li>
+                            <li>Columns: Group, n, Mean, Std Dev</li>
+                        </ul>
+                    </div>
+                    <button class="download-btn" onclick="downloadQ3()">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Q3 Data
+                    </button>
+                </div>
+
+                <!-- Q4 - One-sample test -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Question 4</h2>
+                        <span class="badge">One-sample test</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="description">Harvard LSAT Scores analysis</p>
+                        <ul class="data-info">
+                            <li>Sample: n=20, μ=550, σ=37</li>
+                            <li>Population mean: 500</li>
+                        </ul>
+                    </div>
+                    <button class="download-btn" onclick="downloadQ4()">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Q4 Data
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Click any button to download the corresponding Excel file</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
